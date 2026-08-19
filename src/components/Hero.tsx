@@ -66,6 +66,7 @@ export default function Hero({ onOpenModal }: HeroProps) {
               width={700}
               height={450}
               priority
+              style={{ width: "100%", height: "auto" }}
               className={styles.heroImg}
             />
           </div>

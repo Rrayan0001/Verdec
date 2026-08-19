@@ -39,6 +39,7 @@ export default function Navbar({ onOpenModal }: NavbarProps) {
               width={160}
               height={44}
               priority
+              style={{ width: "auto", height: "auto" }}
               className={styles.logoImg}
             />
           </div>

@@ -14,6 +14,7 @@ export default function Footer() {
                 alt="Verdek Informatik"
                 width={150}
                 height={40}
+                style={{ width: "auto", height: "auto" }}
                 className={styles.footerLogo}
               />
             </div>

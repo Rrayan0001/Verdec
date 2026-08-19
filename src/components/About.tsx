@@ -14,6 +14,7 @@ export default function About() {
               alt="Verdek Informatik Strategic Advisory"
               width={650}
               height={460}
+              style={{ width: "100%", height: "auto" }}
               className={styles.aboutImg}
             />
           </div>

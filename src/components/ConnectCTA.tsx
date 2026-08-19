@@ -19,6 +19,7 @@ export default function ConnectCTA({ onOpenModal }: ConnectCTAProps) {
               alt="Verdek Strategic Collaboration"
               width={600}
               height={450}
+              style={{ width: "100%", height: "auto" }}
               className={styles.connectImg}
             />
           </div>
