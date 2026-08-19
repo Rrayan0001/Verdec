@@ -1,0 +1,28 @@
+{
+  "name": "verdec",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint",
+    "remotion:preview": "remotion preview src/remotion/Root.tsx",
+    "remotion:render-laptop": "remotion render src/remotion/Root.tsx Welcome-Laptop out/welcome-laptop.mp4",
+    "remotion:render-mobile": "remotion render src/remotion/Root.tsx Welcome-Mobile out/welcome-mobile.mp4"
+  },
+  "dependencies": {
+    "@remotion/player": "^4.0.513",
+    "next": "16.3.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "remotion": "^4.0.513"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.1",
+    "typescript": "^5"
+  }
+}
